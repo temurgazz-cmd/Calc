@@ -1,0 +1,6 @@
+{
+  "name": "Formula Kalkulyatori",
+  "description": "High va Low ko'rsatkichlari asosida trading targetlarini hisoblovchi qulay kalkulyator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
